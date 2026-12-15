@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "shift",
+      "conclusion": "Every positive odd translate is included.",
+      "definitions": "The parameter is positive with remainder one on division by two.",
+      "dependencies": "The natural remainder test is equivalent to oddness.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "palette",
+      "conclusion": "Unused labels are allowed even for constant assignments.",
+      "definitions": "The finite codomain gives the available color labels.",
+      "dependencies": "Restriction to positive arguments preserves all tested colors.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "length",
+      "conclusion": "The assertion covers every nontrivial length under the accessibility quantifier.",
+      "definitions": "The natural length begins at two and is unbounded above.",
+      "dependencies": "Singletons are automatic and do not affect accessibility.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "sequence",
+      "conclusion": "Every selected term has the same witnessed color.",
+      "definitions": "A function on naturals encodes a finite initial segment.",
+      "dependencies": "Values beyond the requested length may be filled arbitrarily.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "adjacency",
+      "conclusion": "The last selected term has no extra successor constraint.",
+      "definitions": "A step is tested when the next index is still inside the segment.",
+      "dependencies": "Zero indexing gives exactly one fewer step than terms.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "gaps",
+      "conclusion": "The prime may depend on the adjacent pair.",
+      "definitions": "Each new term adds the fixed shift and a prime to the previous term.",
+      "dependencies": "The equality realizes membership in the translated set of primes.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least shift is one and the least allowed gap there is three.",
+      "clause": "primes",
+      "conclusion": "The prime may depend on the adjacent pair.",
+      "definitions": "Each new term adds the fixed shift and a prime to the previous term.",
+      "dependencies": "The equality realizes membership in the translated set of primes.",
+      "hypotheses": "The shift is fixed while the prime can vary at each step.",
+      "nonvacuity": "In a constant coloring repeating the shift plus two works.",
+      "quantifiers": "Every positive odd shift precedes the coloring and requested length.",
+      "scope_and_credit": "The positive translate is distinct from the unshifted question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3495dca0e259be7cf96f6d3ae0b8dad6197bdf41429101298ebbe404580df934",
+  "repository": "lean4human/L4H-20261215-160344-F784-TwoColorAccessibilityOfOddPositivePrimeTranslates",
+  "reviewer_operation": "site-review-rex_cNyA9qsoxj1WLpL0DJN9UFwnkSaKuotmbfodd20",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The positive translate is distinct from the unshifted question. The shift is fixed while the prime can vary at each step. The stated corollary applies for every positive odd shift. The prime witness is quantified separately for each successive pair.",
+  "source_digest": "1b6bd611964f5eb047583794fbf2bea5f501bc03bb99f770a3724a5c75474567",
+  "target_id": "proposition"
+}

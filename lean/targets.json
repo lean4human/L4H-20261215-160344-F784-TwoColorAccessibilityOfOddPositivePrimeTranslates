@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a6833d02b74625a9293a0d66667d7cbed20fa4167df4eba6b751967cf4790169",
-      "source": {
-        "revision": "d8bc744137435e337fbcc17a538a33d68a55697c",
-        "path": "README.md",
-        "sha256": "1b6bd611964f5eb047583794fbf2bea5f501bc03bb99f770a3724a5c75474567",
-        "authors": [
-          "Bruce M. Landman",
-          "Aaron Robertson"
-        ],
-        "locator": "Open Problem Garden, node 1797, Discussion, third paragraph [LR1], with the definition in the first paragraph",
-        "prior_credit": "Open Problem Garden attributes the result to Bruce M. Landman and Aaron Robertson in their paper on special gaps."
-      },
       "reading": {
         "en": {
           "statement": "For every positive odd integer $t$, every coloring of the positive integers with two available colors and every integer $k\\ge 2$, there are $k$ strictly increasing positive integers of one color such that each successive gap equals $t+p$ for some prime $p$.",
@@ -36,7 +23,44 @@
           "title": "素数集平移正奇数后的二色可达性",
           "value": "整条序列使用同一个平移量，每一步可另选素数。序列各项只需是正整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Length two requires one step. Unused colors are allowed. Steps are strictly positive and the value at zero of the coloring is irrelevant. The smallest permitted translation is one.",
+        "correspondence": {
+          "conclusion": "The first k terms have one color and all consecutive steps satisfy the prescribed condition.",
+          "correspondence": "Positions one through k correspond to indices zero through k minus one. Every finite witness extends arbitrarily after its last term. Restriction recovers exactly the finite conditions. Strict increase makes natural subtraction exact. Prefixes of a longer witness satisfy the shorter requirements.",
+          "definitions": "The shift is fixed before the sequence is chosen. The prime may vary with the step. Terms need not be prime.",
+          "hypotheses": "Every coloring of the positive integers extends to zero arbitrarily, and every total coloring restricts back. Only positive arguments are tested.",
+          "reviewer": "site-review-rex_cNyA9qsoxj1WLpL0DJN9UFwnkSaKuotmbfodd20",
+          "scope": "The domain is fixed by Theorem 4.4 in the cited manuscript. The prime terms of that auxiliary theorem are not a restriction in Corollary 4.5.",
+          "source_statement": "For every positive odd integer $t$, every coloring of the positive integers with two available colors and every integer $k\\ge 2$, there are $k$ strictly increasing positive integers of one color such that each successive gap equals $t+p$ for some prime $p$."
+        },
+        "dependencies": "Mathlib.Data.Nat.Prime.Basic supplies Nat.Prime. No accessibility or enumeration result is assumed.",
+        "domains": "Colors are the elements of Fin 2. Terms are strictly positive naturals. Lengths are naturals at least two. The translation is a positive odd natural.",
+        "evidence": {
+          "audit_sha256": "494cb6535f35147872764fdf538598f17d670980d89e0e44a181215dc23acf6f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3495dca0e259be7cf96f6d3ae0b8dad6197bdf41429101298ebbe404580df934"
+        },
+        "nonvacuity": "For any permitted translation, a constant coloring admits a progression with step equal to the translation plus two.",
+        "preparer": "site-publication-d8bc744137435e337fbcc17a538a33d68a55697c",
+        "reviewer": "site-review-rex_cNyA9qsoxj1WLpL0DJN9UFwnkSaKuotmbfodd20",
+        "source_sha256": "1b6bd611964f5eb047583794fbf2bea5f501bc03bb99f770a3724a5c75474567",
+        "target_digest": "a6833d02b74625a9293a0d66667d7cbed20fa4167df4eba6b751967cf4790169"
+      },
+      "source": {
+        "authors": [
+          "Bruce M. Landman",
+          "Aaron Robertson"
+        ],
+        "locator": "Open Problem Garden, node 1797, Discussion, third paragraph [LR1], with the definition in the first paragraph",
+        "path": "README.md",
+        "prior_credit": "Open Problem Garden attributes the result to Bruce M. Landman and Aaron Robertson in their paper on special gaps.",
+        "revision": "d8bc744137435e337fbcc17a538a33d68a55697c",
+        "sha256": "1b6bd611964f5eb047583794fbf2bea5f501bc03bb99f770a3724a5c75474567"
+      },
+      "state": "ready",
+      "target_digest": "a6833d02b74625a9293a0d66667d7cbed20fa4167df4eba6b751967cf4790169"
     }
   }
 }
