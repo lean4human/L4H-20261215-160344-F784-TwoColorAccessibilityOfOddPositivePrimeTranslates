@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-160344-F784-TwoColorAccessibilityOfOddPositivePrimeTranslates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a6833d02b74625a9293a0d66667d7cbed20fa4167df4eba6b751967cf4790169",
+      "source": {
+        "revision": "d8bc744137435e337fbcc17a538a33d68a55697c",
+        "path": "README.md",
+        "sha256": "1b6bd611964f5eb047583794fbf2bea5f501bc03bb99f770a3724a5c75474567",
+        "authors": [
+          "Bruce M. Landman",
+          "Aaron Robertson"
+        ],
+        "locator": "Open Problem Garden, node 1797, Discussion, third paragraph [LR1], with the definition in the first paragraph",
+        "prior_credit": "Open Problem Garden attributes the result to Bruce M. Landman and Aaron Robertson in their paper on special gaps."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive odd integer $t$, every coloring of the positive integers with two available colors and every integer $k\\ge 2$, there are $k$ strictly increasing positive integers of one color such that each successive gap equals $t+p$ for some prime $p$.",
+          "title": "Two-color accessibility of odd positive translates of the primes",
+          "value": "The translation stays fixed for the whole sequence. The prime may change from step to step, and the terms themselves need only be positive integers."
+        },
+        "zh": {
+          "statement": "对每个正奇数 $t$、任意正整数二染色及每个整数 $k\\ge 2$，都存在同色的严格递增的 $k$ 个正整数，每个相邻差均可写成 $t+p$，其中 $p$ 是素数。",
+          "title": "素数集平移正奇数后的二色可达性",
+          "value": "整条序列使用同一个平移量，每一步可另选素数。序列各项只需是正整数。"
+        }
+      }
+    }
+  }
 }
